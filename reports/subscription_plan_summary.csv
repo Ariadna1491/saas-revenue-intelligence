@@ -1,0 +1,5 @@
+plan_name,active_customers,total_mrr,total_arr,mrr_share_pct,arpu
+Enterprise,49,113329.65,1359955.80,62.96,2312.85
+Business,52,38232.15,458785.80,21.24,735.23
+Professional,72,19958.25,239499.00,11.09,277.20
+Starter,91,8494.20,101930.40,4.72,93.34

@@ -1,0 +1,5 @@
+model,mae,rmse,mape_pct
+Historical Growth,5239.94,6108.30,3.21
+Linear Regression,11253.62,13931.87,6.68
+Naive Forecast,24680.65,29700.77,14.71
+Moving Average,29557.19,33656.47,17.87

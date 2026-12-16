@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_base_price
+1,Starter,99
+2,Professional,299
+3,Business,799
+4,Enterprise,2499

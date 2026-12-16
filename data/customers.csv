@@ -1,0 +1,301 @@
+customer_id,customer_name,segment,industry,country,acquisition_date
+1,Company 0001,Mid-Market,Education,Canada,2024-12-01
+2,Company 0002,Mid-Market,Finance,Canada,2024-12-01
+3,Company 0003,SMB,Manufacturing,United States,2024-12-01
+4,Company 0004,SMB,Manufacturing,United States,2024-12-01
+5,Company 0005,SMB,Education,United States,2024-12-01
+6,Company 0006,Mid-Market,Finance,United States,2024-12-01
+7,Company 0007,SMB,Finance,United States,2024-12-01
+8,Company 0008,SMB,Technology,United States,2024-12-01
+9,Company 0009,SMB,Technology,United States,2024-12-01
+10,Company 0010,SMB,Education,United Kingdom,2024-12-01
+11,Company 0011,SMB,Finance,Canada,2024-12-01
+12,Company 0012,Mid-Market,Retail,United States,2024-12-01
+13,Company 0013,Mid-Market,Finance,United Kingdom,2024-12-01
+14,Company 0014,SMB,Professional Services,United States,2024-12-01
+15,Company 0015,SMB,Manufacturing,United States,2024-12-01
+16,Company 0016,Mid-Market,Finance,United States,2024-12-01
+17,Company 0017,Mid-Market,Manufacturing,Canada,2024-12-01
+18,Company 0018,SMB,Manufacturing,United Kingdom,2024-12-01
+19,Company 0019,Enterprise,Manufacturing,United States,2024-12-01
+20,Company 0020,SMB,Technology,Canada,2024-12-01
+21,Company 0021,SMB,Retail,United States,2024-12-01
+22,Company 0022,Mid-Market,Technology,United States,2024-12-01
+23,Company 0023,Mid-Market,Education,United States,2024-12-01
+24,Company 0024,Mid-Market,Professional Services,United States,2024-12-01
+25,Company 0025,SMB,Professional Services,United States,2024-12-01
+26,Company 0026,SMB,Technology,United States,2024-12-01
+27,Company 0027,Enterprise,Technology,Canada,2024-12-01
+28,Company 0028,Enterprise,Manufacturing,United Kingdom,2024-12-01
+29,Company 0029,Mid-Market,Manufacturing,United States,2024-12-01
+30,Company 0030,Enterprise,Manufacturing,Canada,2024-12-01
+31,Company 0031,SMB,Professional Services,United States,2024-12-01
+32,Company 0032,SMB,Education,Canada,2024-12-01
+33,Company 0033,SMB,Manufacturing,United States,2024-12-01
+34,Company 0034,Mid-Market,Finance,United States,2024-12-01
+35,Company 0035,Enterprise,Education,United Kingdom,2024-12-01
+36,Company 0036,Mid-Market,Manufacturing,United States,2024-12-01
+37,Company 0037,Enterprise,Manufacturing,United States,2024-12-01
+38,Company 0038,SMB,Retail,United States,2024-12-01
+39,Company 0039,SMB,Healthcare,Canada,2024-12-01
+40,Company 0040,SMB,Education,United States,2024-12-01
+41,Company 0041,Mid-Market,Technology,Canada,2024-12-01
+42,Company 0042,SMB,Retail,Canada,2024-12-01
+43,Company 0043,SMB,Manufacturing,United States,2024-12-01
+44,Company 0044,Mid-Market,Retail,United States,2024-12-01
+45,Company 0045,SMB,Technology,United States,2024-12-01
+46,Company 0046,SMB,Technology,United States,2024-12-01
+47,Company 0047,Mid-Market,Finance,United States,2024-12-01
+48,Company 0048,Mid-Market,Healthcare,United States,2024-12-01
+49,Company 0049,Mid-Market,Manufacturing,United States,2024-12-01
+50,Company 0050,Enterprise,Professional Services,United States,2024-12-01
+51,Company 0051,SMB,Healthcare,United States,2024-12-01
+52,Company 0052,SMB,Retail,United States,2024-12-01
+53,Company 0053,Mid-Market,Education,United States,2024-12-01
+54,Company 0054,SMB,Technology,United States,2024-12-01
+55,Company 0055,SMB,Healthcare,United States,2024-12-01
+56,Company 0056,Mid-Market,Healthcare,United States,2024-12-01
+57,Company 0057,SMB,Manufacturing,United States,2024-12-01
+58,Company 0058,Mid-Market,Professional Services,United States,2024-12-01
+59,Company 0059,SMB,Professional Services,United States,2024-12-01
+60,Company 0060,Enterprise,Technology,United States,2024-12-01
+61,Company 0061,Mid-Market,Healthcare,United States,2024-12-01
+62,Company 0062,SMB,Healthcare,United States,2024-12-01
+63,Company 0063,SMB,Technology,United States,2024-12-01
+64,Company 0064,Mid-Market,Healthcare,United States,2024-12-01
+65,Company 0065,Mid-Market,Healthcare,United States,2024-12-01
+66,Company 0066,SMB,Technology,United States,2024-12-01
+67,Company 0067,Mid-Market,Manufacturing,United States,2024-12-01
+68,Company 0068,SMB,Education,United States,2024-12-01
+69,Company 0069,SMB,Education,United States,2024-12-01
+70,Company 0070,SMB,Technology,United States,2024-12-01
+71,Company 0071,SMB,Manufacturing,United States,2024-12-01
+72,Company 0072,SMB,Professional Services,Canada,2024-12-01
+73,Company 0073,SMB,Technology,United States,2024-12-01
+74,Company 0074,SMB,Education,United Kingdom,2024-12-01
+75,Company 0075,SMB,Technology,United States,2024-12-01
+76,Company 0076,Mid-Market,Technology,United States,2026-03-01
+77,Company 0077,SMB,Technology,Canada,2026-11-01
+78,Company 0078,Mid-Market,Finance,Canada,2025-08-01
+79,Company 0079,Enterprise,Finance,United States,2025-05-01
+80,Company 0080,Enterprise,Education,Canada,2026-11-01
+81,Company 0081,SMB,Finance,United Kingdom,2025-03-01
+82,Company 0082,Mid-Market,Manufacturing,United States,2026-10-01
+83,Company 0083,Mid-Market,Finance,Canada,2025-04-01
+84,Company 0084,Mid-Market,Education,United Kingdom,2026-04-01
+85,Company 0085,Mid-Market,Technology,United States,2025-09-01
+86,Company 0086,SMB,Retail,United States,2026-10-01
+87,Company 0087,SMB,Healthcare,United States,2025-01-01
+88,Company 0088,Mid-Market,Technology,Canada,2026-10-01
+89,Company 0089,SMB,Finance,United States,2026-12-01
+90,Company 0090,Mid-Market,Technology,United States,2026-06-01
+91,Company 0091,Mid-Market,Manufacturing,United States,2025-12-01
+92,Company 0092,SMB,Retail,United States,2025-10-01
+93,Company 0093,Mid-Market,Manufacturing,United States,2025-02-01
+94,Company 0094,SMB,Professional Services,Canada,2025-02-01
+95,Company 0095,SMB,Healthcare,Canada,2025-10-01
+96,Company 0096,SMB,Education,United States,2026-05-01
+97,Company 0097,Mid-Market,Manufacturing,United States,2025-07-01
+98,Company 0098,Mid-Market,Healthcare,United States,2025-02-01
+99,Company 0099,SMB,Retail,United States,2026-10-01
+100,Company 0100,Mid-Market,Retail,United States,2025-01-01
+101,Company 0101,SMB,Technology,United States,2026-02-01
+102,Company 0102,SMB,Education,United States,2025-02-01
+103,Company 0103,Enterprise,Retail,United States,2025-09-01
+104,Company 0104,SMB,Manufacturing,United States,2025-01-01
+105,Company 0105,SMB,Retail,United States,2026-07-01
+106,Company 0106,SMB,Finance,United Kingdom,2026-04-01
+107,Company 0107,SMB,Finance,United Kingdom,2026-04-01
+108,Company 0108,SMB,Professional Services,United States,2026-02-01
+109,Company 0109,SMB,Technology,United States,2026-04-01
+110,Company 0110,Enterprise,Manufacturing,United States,2025-11-01
+111,Company 0111,Enterprise,Finance,United States,2026-01-01
+112,Company 0112,SMB,Retail,United States,2026-03-01
+113,Company 0113,SMB,Healthcare,United States,2025-06-01
+114,Company 0114,SMB,Education,United Kingdom,2026-02-01
+115,Company 0115,SMB,Manufacturing,United States,2025-03-01
+116,Company 0116,SMB,Education,United States,2025-09-01
+117,Company 0117,Mid-Market,Finance,United States,2026-10-01
+118,Company 0118,SMB,Manufacturing,United States,2025-03-01
+119,Company 0119,SMB,Retail,United States,2025-04-01
+120,Company 0120,Mid-Market,Retail,United States,2026-03-01
+121,Company 0121,Mid-Market,Education,United Kingdom,2025-08-01
+122,Company 0122,Mid-Market,Healthcare,United States,2025-01-01
+123,Company 0123,Mid-Market,Technology,United States,2025-06-01
+124,Company 0124,Enterprise,Education,Canada,2025-03-01
+125,Company 0125,SMB,Healthcare,Canada,2026-06-01
+126,Company 0126,SMB,Healthcare,United States,2026-04-01
+127,Company 0127,Mid-Market,Manufacturing,Canada,2025-11-01
+128,Company 0128,Mid-Market,Technology,United States,2026-06-01
+129,Company 0129,Mid-Market,Technology,United States,2026-03-01
+130,Company 0130,Mid-Market,Education,United States,2025-04-01
+131,Company 0131,Mid-Market,Manufacturing,Canada,2026-11-01
+132,Company 0132,Enterprise,Manufacturing,United States,2025-05-01
+133,Company 0133,SMB,Professional Services,United States,2026-03-01
+134,Company 0134,Enterprise,Healthcare,United Kingdom,2025-05-01
+135,Company 0135,Mid-Market,Retail,United States,2025-01-01
+136,Company 0136,SMB,Finance,United States,2025-11-01
+137,Company 0137,SMB,Finance,United States,2025-01-01
+138,Company 0138,SMB,Healthcare,United Kingdom,2026-11-01
+139,Company 0139,Mid-Market,Professional Services,United States,2025-04-01
+140,Company 0140,SMB,Education,United States,2026-09-01
+141,Company 0141,Mid-Market,Retail,United States,2026-05-01
+142,Company 0142,SMB,Manufacturing,United States,2025-04-01
+143,Company 0143,SMB,Professional Services,United States,2026-07-01
+144,Company 0144,SMB,Education,United States,2026-01-01
+145,Company 0145,SMB,Retail,United States,2026-04-01
+146,Company 0146,SMB,Retail,United States,2026-04-01
+147,Company 0147,Mid-Market,Retail,United States,2026-04-01
+148,Company 0148,SMB,Education,United States,2026-02-01
+149,Company 0149,SMB,Retail,United Kingdom,2025-07-01
+150,Company 0150,SMB,Technology,United States,2025-02-01
+151,Company 0151,Enterprise,Retail,United States,2026-08-01
+152,Company 0152,Mid-Market,Manufacturing,United States,2026-02-01
+153,Company 0153,Enterprise,Retail,United States,2026-01-01
+154,Company 0154,Mid-Market,Manufacturing,Canada,2025-09-01
+155,Company 0155,SMB,Professional Services,Canada,2026-12-01
+156,Company 0156,Mid-Market,Finance,United States,2025-01-01
+157,Company 0157,SMB,Finance,United States,2026-09-01
+158,Company 0158,SMB,Education,United States,2026-02-01
+159,Company 0159,Enterprise,Healthcare,United States,2025-07-01
+160,Company 0160,SMB,Healthcare,United States,2025-12-01
+161,Company 0161,SMB,Technology,Canada,2025-03-01
+162,Company 0162,Enterprise,Finance,United States,2025-08-01
+163,Company 0163,SMB,Retail,United States,2025-07-01
+164,Company 0164,SMB,Manufacturing,United States,2025-07-01
+165,Company 0165,SMB,Manufacturing,United States,2025-03-01
+166,Company 0166,Mid-Market,Technology,United States,2026-01-01
+167,Company 0167,SMB,Manufacturing,United States,2026-10-01
+168,Company 0168,SMB,Retail,United States,2026-07-01
+169,Company 0169,Enterprise,Manufacturing,United States,2026-10-01
+170,Company 0170,SMB,Education,United States,2026-11-01
+171,Company 0171,SMB,Healthcare,United States,2026-01-01
+172,Company 0172,SMB,Healthcare,United States,2025-11-01
+173,Company 0173,Mid-Market,Retail,United States,2026-10-01
+174,Company 0174,Mid-Market,Healthcare,United States,2025-07-01
+175,Company 0175,SMB,Professional Services,United States,2026-12-01
+176,Company 0176,SMB,Finance,United States,2025-02-01
+177,Company 0177,SMB,Technology,United States,2025-03-01
+178,Company 0178,SMB,Manufacturing,United Kingdom,2026-02-01
+179,Company 0179,SMB,Retail,United States,2025-06-01
+180,Company 0180,SMB,Finance,Canada,2025-06-01
+181,Company 0181,SMB,Professional Services,United States,2025-01-01
+182,Company 0182,Mid-Market,Technology,Canada,2026-12-01
+183,Company 0183,SMB,Finance,Canada,2025-03-01
+184,Company 0184,Mid-Market,Education,United States,2025-03-01
+185,Company 0185,SMB,Retail,United States,2026-02-01
+186,Company 0186,Mid-Market,Healthcare,United States,2025-04-01
+187,Company 0187,SMB,Manufacturing,United States,2026-03-01
+188,Company 0188,SMB,Retail,United States,2026-01-01
+189,Company 0189,SMB,Healthcare,United States,2026-03-01
+190,Company 0190,Mid-Market,Manufacturing,United Kingdom,2025-12-01
+191,Company 0191,Mid-Market,Professional Services,United States,2026-04-01
+192,Company 0192,Mid-Market,Professional Services,United Kingdom,2025-05-01
+193,Company 0193,Mid-Market,Retail,United States,2026-08-01
+194,Company 0194,Mid-Market,Retail,United States,2025-05-01
+195,Company 0195,SMB,Technology,United States,2025-05-01
+196,Company 0196,Mid-Market,Healthcare,United States,2026-06-01
+197,Company 0197,SMB,Professional Services,United Kingdom,2025-04-01
+198,Company 0198,SMB,Education,United States,2025-10-01
+199,Company 0199,Mid-Market,Healthcare,United States,2026-12-01
+200,Company 0200,SMB,Education,United States,2025-07-01
+201,Company 0201,SMB,Professional Services,United States,2026-08-01
+202,Company 0202,Mid-Market,Finance,United States,2025-10-01
+203,Company 0203,Enterprise,Manufacturing,United States,2025-04-01
+204,Company 0204,Enterprise,Education,United States,2026-09-01
+205,Company 0205,SMB,Finance,United States,2025-11-01
+206,Company 0206,Enterprise,Professional Services,United States,2025-11-01
+207,Company 0207,SMB,Technology,United States,2025-04-01
+208,Company 0208,Enterprise,Retail,United States,2026-04-01
+209,Company 0209,Mid-Market,Healthcare,United States,2026-06-01
+210,Company 0210,Enterprise,Finance,United States,2026-02-01
+211,Company 0211,SMB,Technology,United States,2025-05-01
+212,Company 0212,SMB,Healthcare,United States,2025-03-01
+213,Company 0213,Mid-Market,Healthcare,United States,2026-10-01
+214,Company 0214,Mid-Market,Education,United States,2026-03-01
+215,Company 0215,SMB,Manufacturing,United States,2026-10-01
+216,Company 0216,SMB,Retail,Canada,2025-03-01
+217,Company 0217,SMB,Retail,United States,2026-11-01
+218,Company 0218,SMB,Healthcare,Canada,2025-08-01
+219,Company 0219,Mid-Market,Technology,United States,2026-10-01
+220,Company 0220,SMB,Retail,United States,2026-03-01
+221,Company 0221,Mid-Market,Education,United States,2026-07-01
+222,Company 0222,SMB,Manufacturing,United States,2026-07-01
+223,Company 0223,Mid-Market,Technology,United States,2026-10-01
+224,Company 0224,Mid-Market,Retail,Canada,2025-09-01
+225,Company 0225,Mid-Market,Finance,United States,2026-09-01
+226,Company 0226,SMB,Healthcare,United States,2025-02-01
+227,Company 0227,SMB,Healthcare,United States,2026-07-01
+228,Company 0228,SMB,Technology,United States,2026-08-01
+229,Company 0229,SMB,Professional Services,United States,2025-11-01
+230,Company 0230,SMB,Finance,United States,2026-09-01
+231,Company 0231,Mid-Market,Healthcare,United States,2026-02-01
+232,Company 0232,SMB,Education,United Kingdom,2025-03-01
+233,Company 0233,SMB,Healthcare,United States,2026-05-01
+234,Company 0234,SMB,Manufacturing,United States,2026-02-01
+235,Company 0235,Mid-Market,Technology,United States,2026-08-01
+236,Company 0236,SMB,Professional Services,United States,2026-12-01
+237,Company 0237,SMB,Professional Services,United States,2026-01-01
+238,Company 0238,Enterprise,Education,United States,2026-01-01
+239,Company 0239,Mid-Market,Healthcare,United States,2026-07-01
+240,Company 0240,Mid-Market,Retail,United States,2025-06-01
+241,Company 0241,SMB,Retail,Canada,2026-03-01
+242,Company 0242,Mid-Market,Professional Services,United States,2026-12-01
+243,Company 0243,SMB,Finance,United States,2026-02-01
+244,Company 0244,SMB,Technology,United States,2025-01-01
+245,Company 0245,SMB,Professional Services,United States,2025-10-01
+246,Company 0246,SMB,Education,United States,2026-02-01
+247,Company 0247,Mid-Market,Finance,United States,2026-06-01
+248,Company 0248,Mid-Market,Technology,Canada,2025-01-01
+249,Company 0249,Enterprise,Finance,United States,2026-10-01
+250,Company 0250,Mid-Market,Retail,United States,2025-04-01
+251,Company 0251,Mid-Market,Manufacturing,United States,2025-04-01
+252,Company 0252,SMB,Professional Services,Canada,2026-09-01
+253,Company 0253,Enterprise,Finance,United States,2026-01-01
+254,Company 0254,Enterprise,Technology,Canada,2026-11-01
+255,Company 0255,SMB,Finance,United Kingdom,2026-06-01
+256,Company 0256,SMB,Education,United States,2025-12-01
+257,Company 0257,Mid-Market,Retail,United Kingdom,2025-07-01
+258,Company 0258,SMB,Finance,United States,2025-09-01
+259,Company 0259,SMB,Professional Services,United States,2026-02-01
+260,Company 0260,SMB,Manufacturing,Canada,2026-05-01
+261,Company 0261,SMB,Manufacturing,United States,2025-07-01
+262,Company 0262,SMB,Technology,United States,2026-03-01
+263,Company 0263,Mid-Market,Professional Services,Canada,2025-02-01
+264,Company 0264,SMB,Manufacturing,United States,2025-05-01
+265,Company 0265,Enterprise,Manufacturing,United Kingdom,2026-04-01
+266,Company 0266,SMB,Education,United States,2026-12-01
+267,Company 0267,SMB,Finance,United States,2026-02-01
+268,Company 0268,SMB,Healthcare,United States,2025-02-01
+269,Company 0269,Enterprise,Manufacturing,United States,2026-05-01
+270,Company 0270,Enterprise,Retail,United States,2026-10-01
+271,Company 0271,SMB,Healthcare,United States,2025-07-01
+272,Company 0272,Mid-Market,Healthcare,United States,2025-08-01
+273,Company 0273,SMB,Professional Services,United States,2025-03-01
+274,Company 0274,SMB,Finance,United States,2025-12-01
+275,Company 0275,Mid-Market,Education,Canada,2025-01-01
+276,Company 0276,SMB,Finance,United States,2025-02-01
+277,Company 0277,Enterprise,Retail,United Kingdom,2026-09-01
+278,Company 0278,SMB,Education,United States,2025-09-01
+279,Company 0279,Enterprise,Technology,United States,2025-11-01
+280,Company 0280,Mid-Market,Retail,United Kingdom,2025-01-01
+281,Company 0281,SMB,Education,United States,2026-11-01
+282,Company 0282,Enterprise,Manufacturing,United States,2026-11-01
+283,Company 0283,SMB,Technology,United States,2025-09-01
+284,Company 0284,SMB,Healthcare,United States,2025-09-01
+285,Company 0285,SMB,Retail,United States,2026-11-01
+286,Company 0286,SMB,Healthcare,United Kingdom,2026-05-01
+287,Company 0287,Mid-Market,Education,United States,2026-12-01
+288,Company 0288,SMB,Manufacturing,United States,2026-07-01
+289,Company 0289,Enterprise,Retail,United States,2026-08-01
+290,Company 0290,SMB,Education,United States,2026-08-01
+291,Company 0291,Mid-Market,Education,United States,2026-12-01
+292,Company 0292,SMB,Professional Services,United Kingdom,2025-05-01
+293,Company 0293,Enterprise,Professional Services,United States,2026-04-01
+294,Company 0294,Enterprise,Manufacturing,United States,2026-06-01
+295,Company 0295,SMB,Retail,United States,2026-12-01
+296,Company 0296,Mid-Market,Education,United States,2025-11-01
+297,Company 0297,Mid-Market,Education,United States,2025-03-01
+298,Company 0298,SMB,Healthcare,United States,2025-04-01
+299,Company 0299,SMB,Professional Services,United States,2025-11-01
+300,Company 0300,Enterprise,Professional Services,United States,2026-12-01

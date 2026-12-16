@@ -1,0 +1,2 @@
+month_start,opening_mrr,closing_mrr,arr,opening_customers,active_customers,new_mrr,expansion_mrr,contraction_mrr,churned_mrr,reactivation_mrr,churned_customers,net_mrr_change,arpu,mom_growth_pct,yoy_growth_pct,customer_churn_rate_pct,nrr_pct,grr_pct
+2026-12-01,176825.00,180014.25,2160171.00,258.00,264,6113.70,2600.00,-1900.00,-4423.45,799.00,7,3189.25,681.87,1.80,91.95,2.71,97.89,96.42

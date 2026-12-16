@@ -1,0 +1,36 @@
+Validation,Status
+Customers: primary key unique,PASS
+Plans: primary key unique,PASS
+Subscriptions: primary key unique,PASS
+Subscription Events: primary key unique,PASS
+Monthly Revenue: primary key unique,PASS
+Date Dimension: primary key unique,PASS
+Required fields populated,PASS
+No duplicate rows,PASS
+Subscription customer IDs valid,PASS
+Subscription plan IDs valid,PASS
+Event subscription IDs valid,PASS
+Event plan IDs valid,PASS
+Snapshot subscription IDs valid,PASS
+Snapshot plan IDs valid,PASS
+One subscription per customer (simulation rule),PASS
+Calendar complete,PASS
+Snapshot and event dates valid,PASS
+No snapshots or events before subscription start,PASS
+Monthly subscription history complete,PASS
+Billing frequencies and discounts valid,PASS
+Subscription status and snapshot activity valid,PASS
+Active snapshots have future renewal dates,PASS
+Inactive snapshots have no upcoming renewal date,PASS
+Event types valid,PASS
+Exactly one original activation per subscription,PASS
+Previous plan missing only for new subscriptions,PASS
+Nonnegative MRR and positive plan prices,PASS
+"Snapshot MRR agrees with plan, discount and activity",PASS
+Every event change equals new minus previous MRR,PASS
+MRR movement rules valid,PASS
+Event history balances within each subscription,PASS
+All events belong to a monthly snapshot,PASS
+Every subscription-month MRR reconciles to its events,PASS
+Latest subscription statuses and plans match snapshots,PASS
+Monthly MRR reconciliation balanced,PASS
