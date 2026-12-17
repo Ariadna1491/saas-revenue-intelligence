@@ -26,6 +26,23 @@ The project integrates relational database design, SQL analytics, Python data pr
 - Forecast recurring revenue for the next six months.
 - Validate financial data accuracy across analytical platforms.
 
+## Business Impact & Operational Efficiency
+
+When recurring revenue changes, Finance needs to explain why. The MRR movement bridge breaks down the change, and the retention dashboard lets analysts explore customer losses without rebuilding a spreadsheet for each question. The renewal pipeline helps the team decide which contracts to review next.
+
+### Illustrative monthly time savings
+
+These are hypothetical staffing assumptions, not measured results. Both workflows start with available source data and end with a reviewed report.
+
+| Task | Manual | Using the project | Time saved |
+|---|---:|---:|---:|
+| Calculate and check revenue and retention metrics | 120 min | 10 min | 110 min |
+| Assemble and review the reporting package | 180 min | 15 min | 165 min |
+
+Across 12 monthly cycles, 275 minutes per cycle would free up **55 hours per year** for activities such as investigating churn and reviewing upcoming renewals.
+
+To test this estimate, time both workflows on the same data across several cycles, including refreshes, corrections and review. Compare output accuracy and deduct setup and maintenance time before reporting net savings.
+
 ## Technology Stack
 
 | Technology | Purpose |
